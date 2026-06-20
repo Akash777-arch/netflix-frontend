@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo">
+        <button id="loginBtn" class="nav-btn">Sign In</button>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-video-container" id="heroVideoContainer">
+            </div>
+        <div class="hero-content">
+            <h1 id="heroTitle">Loading...</h1>
+            <div class="hero-buttons">
+                <button class="btn play-btn">▶ Play</button>
+                <button class="btn info-btn">ⓘ More Info</button>
+            </div>
+            <p id="heroDescription" class="hero-description"></p>
+        </div>
+        <div class="hero-fade-bottom"></div>
+    </header>
+
+    <main id="mainContent">
+        </main>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2>Sign In</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email or phone number" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="submit-btn">Sign In</button>
+                <div class="help-links">
+                    <label><input type="checkbox" checked> Remember me</label>
+                    <a href="#">Need help?</a>
+                </div>
+            </form>
+            <p class="signup-text">New to Netflix? <b>Sign up now.</b></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
